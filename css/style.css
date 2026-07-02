@@ -1,0 +1,16 @@
+body{
+    background-image: url('../img/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
+    color: bisque;
+}
+
+.application{
+    background-color: darkslategray;
+    width: 50%;
+    margin-top: 20px;
+
+}
